@@ -1,5 +1,7 @@
 # Spring Boot 4 REST APIs: Building Modern REST APIs
 
+**Updated to Spring Boot 4.2 and Java 27**
+
 [![Build Status](https://github.com/darbyluv2code/spring-boot-rest-apis/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/spring-boot-rest-apis/actions/workflows/build.yml)
 
 Source code for the course: [Spring Boot 4 REST APIs: Building Modern REST APIs](https://www.udemy.com/course/spring-boot-rest-apis/)
